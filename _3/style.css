@@ -1,0 +1,21 @@
+.table td,
+.table th {
+  border: 1px;
+  border-color: #ccc;
+  padding: 5px, 10px;
+}
+
+.table {
+  border-collapse: separate;
+  width: 500px;
+}
+
+.table thead {
+  background-color: #f0f1f4;
+}
+
+.table tfoot {
+  background-color: #121212;
+  color: #fff;
+  text-align: right;
+}
